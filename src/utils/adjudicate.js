@@ -26,7 +26,7 @@ Total: Rs.${claimedTotal}
 
 NOTES: ${form.notes || "none"}`
 
-  const response = await fetch("https://api.anthropic.com/v1/messages", {
+  const response = await fetch("/api/adjudicate", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
